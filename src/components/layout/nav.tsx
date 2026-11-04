@@ -44,10 +44,11 @@ const navItems = [
     href: "/learn",
     requiresGuides: true,
   },
-  {
-    name: "Our team",
-    href: "/team",
-  },
+  // /team hidden for now, restore this entry later:
+  // {
+  //   name: "Our team",
+  //   href: "/team",
+  // },
   {
     name: "Contact Us",
     // hidden: true,
@@ -72,10 +73,11 @@ const mobileNavItems = [
     name: "Our Courses",
     href: "/courses",
   },
-  {
-    name: "Our team",
-    href: "/team",
-  },
+  // /team hidden for now, restore this entry later:
+  // {
+  //   name: "Our team",
+  //   href: "/team",
+  // },
   {
     name: "Contact Us",
     // hidden: true,

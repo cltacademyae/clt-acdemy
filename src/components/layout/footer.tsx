@@ -69,7 +69,7 @@ const Footer = ({ footerLinks }: { footerLinks?: React.ReactNode }) => {
                 { href: "/", name: "Home" },
                 { href: "/about", name: "About" },
                 { href: "/courses", name: "Our Courses" },
-                { href: "/team", name: "Our Team" },
+                // { href: "/team", name: "Our Team" }, // hidden for now
                 { href: "/contact", name: "Contact Us" },
                 { href: "/gallery", name: "Gallery" },
                 { href: "/blogs", name: "Blogs" },

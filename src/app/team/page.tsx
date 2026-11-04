@@ -8,9 +8,13 @@ import Faq from "@/components/page-sections/home/faq";
 import Testimonials from "@/components/page-sections/home/testimonials";
 import TeamListing from "@/components/page-sections/team/teamListing";
 import React from "react";
+import { notFound } from "next/navigation";
 import tTitle from "@/../public/title/4.jpeg"
 
+// Page hidden for now: remove this notFound() call to bring /team back.
 const page = () => {
+  notFound();
+
   return (
     <>
       <PageTitleContainer

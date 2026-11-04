@@ -25,7 +25,7 @@ const LINKS = [
   { href: "/courses", label: "Trading courses" },
   { href: "/blogs", label: "Trading blog" },
   { href: "/about", label: "About CLT Academy" },
-  { href: "/team", label: "Our mentors" },
+  // { href: "/team", label: "Our mentors" }, // hidden for now
   { href: "/contact", label: "Contact us" },
 ];
 
