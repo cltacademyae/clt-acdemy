@@ -1,4 +1,4 @@
-import { getBlogPosts, slugify } from "@/lib/getBlogPosts";
+import { getBlogPostById, getBlogPosts, slugify } from "@/lib/getBlogPosts";
 import { withBrand } from "@/const/seo";
 import { PILLAR_SLUGS, type Guide } from "@/const/learn";
 import type { Post } from "@/types";
@@ -61,9 +61,17 @@ export async function getGuides(): Promise<Guide[]> {
   return [...pillars, ...extras];
 }
 
+/**
+ * Guide lists come from post summaries, which carry no `content`; the guide
+ * page needs it, so the matched guide is fetched in full.
+ */
 export async function getGuideBySlug(slug: string): Promise<Guide | undefined> {
   const target = decodeURIComponent(slug);
-  return (await getGuides()).find((g) => g.slug === target);
+  const posts = (await getBlogPosts()).filter(isGuide);
+  const match = posts.find((p) => (p.slug || slugify(p.title)) === target);
+  if (!match) return undefined;
+  const full = match.content ? match : await getBlogPostById(match._id);
+  return full ? toGuide(full) : undefined;
 }
 
 /** Slugs that must not also render under /blogs. */
