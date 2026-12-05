@@ -73,6 +73,7 @@ const Footer = ({ footerLinks }: { footerLinks?: React.ReactNode }) => {
                 { href: "/contact", name: "Contact Us" },
                 { href: "/gallery", name: "Gallery" },
                 { href: "/blogs", name: "Blogs" },
+                { href: "https://reviews.clt-academy.com", name: "Student Reviews" },
               ].map((link) => (
                 <li key={link.href}>
                   <Link href={link.href} className="hover:text-white">
